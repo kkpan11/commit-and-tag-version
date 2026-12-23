@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [13.6.3](https://github.com/absolute-version/commit-and-tag-version/compare/v13.6.2...v13.6.3) (2026-12-23)
+
+
+### Bug Fixes
+
+* **python:** don't bump target-version or python_version in pyproject.toml ([#404](https://github.com/absolute-version/commit-and-tag-version/issues/404)) ([b2cab96](https://github.com/absolute-version/commit-and-tag-version/commit/b2cab96efae0cd93b899f886e937b3dc5032aff5))
+
 ## [13.6.2](https://github.com/absolute-version/commit-and-tag-version/compare/v13.6.1...v13.6.2) (2026-12-21)
 
 
